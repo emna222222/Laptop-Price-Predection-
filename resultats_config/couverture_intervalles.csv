@@ -1,0 +1,10 @@
+Groupe,Nb lignes,Couverture brute (%),Couverture calibrée (%),Largeur brute (€),Largeur calibrée (€)
+Global,2769,21.99,36.84,254.34,670.65
+État = Neuf,1985,23.02,35.31,251.02,667.33
+État = Reconditionné,784,19.39,40.69,262.72,679.03
+CPU = AMD Ryzen 7 7840HS,123,82.93,98.37,867.02,1283.33
+CPU = AMD Ryzen 9 7940HS,78,96.15,100.0,609.73,1026.04
+CPU = CPU inconnu du train,520,44.81,94.42,448.5,864.81
+CPU = Intel Core i5-13420H,1805,0.0,4.82,106.58,522.89
+CPU = Intel Core i7-13700H,125,71.2,100.0,544.43,960.74
+CPU = Intel Core i9-13900H,118,93.22,100.0,478.01,894.32
