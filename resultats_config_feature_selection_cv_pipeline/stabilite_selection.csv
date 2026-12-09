@@ -1,0 +1,265 @@
+Scénario,Expérience,Prétraitement,Sélecteur,Variable source,Variable encodée,Plis disponibles,Plis sélectionnés,Fréquence sélection (%)
+config,Prix_HT,arbres,Corrélation f_regression,CPU,CPU_AMD Ryzen 5 7640U,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,Prix_HT,arbres,Corrélation f_regression,CPU,CPU_Intel Core i5-13420H,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,CPU,CPU_Intel Core i9-13900H,5,1,20.0
+config,Prix_HT,arbres,Corrélation f_regression,Cache (MB),Cache (MB),5,5,100.0
+config,Prix_HT,arbres,Corrélation f_regression,Cœurs,Cœurs,5,5,100.0
+config,Prix_HT,arbres,Corrélation f_regression,Etat_Reconditionne,Etat_Reconditionne,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,GPU,GPU_AMD Radeon 780M,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 3050 Laptop,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4060 Laptop,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4080 Laptop,5,2,40.0
+config,Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4090 Laptop,5,4,80.0
+config,Prix_HT,arbres,Corrélation f_regression,Mois,Mois,5,0,0.0
+config,Prix_HT,arbres,Corrélation f_regression,Score CPU,Score CPU,5,5,100.0
+config,Prix_HT,arbres,Corrélation f_regression,Score GPU,Score GPU,5,5,100.0
+config,Prix_HT,arbres,Corrélation f_regression,TDP (W),TDP (W),5,5,100.0
+config,Prix_HT,arbres,Corrélation f_regression,Threads,Threads,5,5,100.0
+config,Prix_HT,arbres,Corrélation f_regression,VRAM (GB),VRAM (GB),5,5,100.0
+config,Prix_HT,arbres,Importance RF médiane,CPU,CPU_AMD Ryzen 5 7640U,5,0,0.0
+config,Prix_HT,arbres,Importance RF médiane,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,Prix_HT,arbres,Importance RF médiane,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,Prix_HT,arbres,Importance RF médiane,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,Prix_HT,arbres,Importance RF médiane,CPU,CPU_Intel Core i5-13420H,5,0,0.0
+config,Prix_HT,arbres,Importance RF médiane,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,Prix_HT,arbres,Importance RF médiane,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,Prix_HT,arbres,Importance RF médiane,Cache (MB),Cache (MB),5,4,80.0
+config,Prix_HT,arbres,Importance RF médiane,Cœurs,Cœurs,5,0,0.0
+config,Prix_HT,arbres,Importance RF médiane,Etat_Reconditionne,Etat_Reconditionne,5,5,100.0
+config,Prix_HT,arbres,Importance RF médiane,GPU,GPU_AMD Radeon 780M,5,1,20.0
+config,Prix_HT,arbres,Importance RF médiane,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 3050 Laptop,5,4,80.0
+config,Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 4060 Laptop,5,5,100.0
+config,Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 4070 Laptop,4,1,25.0
+config,Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 4080 Laptop,5,2,40.0
+config,Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 4090 Laptop,5,1,20.0
+config,Prix_HT,arbres,Importance RF médiane,Mois,Mois,5,3,60.0
+config,Prix_HT,arbres,Importance RF médiane,Score CPU,Score CPU,5,5,100.0
+config,Prix_HT,arbres,Importance RF médiane,Score GPU,Score GPU,5,5,100.0
+config,Prix_HT,arbres,Importance RF médiane,TDP (W),TDP (W),5,4,80.0
+config,Prix_HT,arbres,Importance RF médiane,Threads,Threads,5,5,100.0
+config,Prix_HT,arbres,Importance RF médiane,VRAM (GB),VRAM (GB),5,5,100.0
+config,Prix_HT,arbres,RFE Ridge,CPU,CPU_AMD Ryzen 5 7640U,5,4,80.0
+config,Prix_HT,arbres,RFE Ridge,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,CPU,CPU_AMD Ryzen 9 7940HS,5,5,100.0
+config,Prix_HT,arbres,RFE Ridge,CPU,CPU_Intel Core i3-1315U,4,1,25.0
+config,Prix_HT,arbres,RFE Ridge,CPU,CPU_Intel Core i5-13420H,5,1,20.0
+config,Prix_HT,arbres,RFE Ridge,CPU,CPU_Intel Core i7-13700H,5,5,100.0
+config,Prix_HT,arbres,RFE Ridge,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,Cache (MB),Cache (MB),5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,Cœurs,Cœurs,5,1,20.0
+config,Prix_HT,arbres,RFE Ridge,Etat_Reconditionne,Etat_Reconditionne,5,5,100.0
+config,Prix_HT,arbres,RFE Ridge,GPU,GPU_AMD Radeon 780M,5,4,80.0
+config,Prix_HT,arbres,RFE Ridge,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 3050 Laptop,5,5,100.0
+config,Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 4060 Laptop,5,5,100.0
+config,Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 4080 Laptop,5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 4090 Laptop,5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,Mois,Mois,5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,Score CPU,Score CPU,5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,Score GPU,Score GPU,5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,TDP (W),TDP (W),5,0,0.0
+config,Prix_HT,arbres,RFE Ridge,Threads,Threads,5,5,100.0
+config,Prix_HT,arbres,RFE Ridge,VRAM (GB),VRAM (GB),5,5,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_Intel Core i5-13420H,5,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_Intel Core i9-13900H,5,1,20.0
+config,Prix_HT,lineaire,Corrélation f_regression,Cache (MB),Cache (MB),5,5,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,Cœurs,Cœurs,5,5,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,Etat_Reconditionne,Etat_Reconditionne,5,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 3050 Laptop,5,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4060 Laptop,5,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4080 Laptop,5,2,40.0
+config,Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4090 Laptop,5,4,80.0
+config,Prix_HT,lineaire,Corrélation f_regression,Mois,Mois,5,0,0.0
+config,Prix_HT,lineaire,Corrélation f_regression,Score CPU,Score CPU,5,5,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,Score GPU,Score GPU,5,5,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,TDP (W),TDP (W),5,5,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,Threads,Threads,5,5,100.0
+config,Prix_HT,lineaire,Corrélation f_regression,VRAM (GB),VRAM (GB),5,5,100.0
+config,Prix_HT,lineaire,Importance RF médiane,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,Prix_HT,lineaire,Importance RF médiane,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,Prix_HT,lineaire,Importance RF médiane,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,Prix_HT,lineaire,Importance RF médiane,CPU,CPU_Intel Core i5-13420H,5,0,0.0
+config,Prix_HT,lineaire,Importance RF médiane,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,Prix_HT,lineaire,Importance RF médiane,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,Prix_HT,lineaire,Importance RF médiane,Cache (MB),Cache (MB),5,4,80.0
+config,Prix_HT,lineaire,Importance RF médiane,Cœurs,Cœurs,5,0,0.0
+config,Prix_HT,lineaire,Importance RF médiane,Etat_Reconditionne,Etat_Reconditionne,5,5,100.0
+config,Prix_HT,lineaire,Importance RF médiane,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 3050 Laptop,5,4,80.0
+config,Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 4060 Laptop,5,5,100.0
+config,Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 4080 Laptop,5,1,20.0
+config,Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 4090 Laptop,5,1,20.0
+config,Prix_HT,lineaire,Importance RF médiane,Mois,Mois,5,1,20.0
+config,Prix_HT,lineaire,Importance RF médiane,Score CPU,Score CPU,5,5,100.0
+config,Prix_HT,lineaire,Importance RF médiane,Score GPU,Score GPU,5,5,100.0
+config,Prix_HT,lineaire,Importance RF médiane,TDP (W),TDP (W),5,4,80.0
+config,Prix_HT,lineaire,Importance RF médiane,Threads,Threads,5,5,100.0
+config,Prix_HT,lineaire,Importance RF médiane,VRAM (GB),VRAM (GB),5,5,100.0
+config,Prix_HT,lineaire,RFE Ridge,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,Prix_HT,lineaire,RFE Ridge,CPU,CPU_AMD Ryzen 9 7940HS,5,3,60.0
+config,Prix_HT,lineaire,RFE Ridge,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,Prix_HT,lineaire,RFE Ridge,CPU,CPU_Intel Core i5-13420H,5,5,100.0
+config,Prix_HT,lineaire,RFE Ridge,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,Prix_HT,lineaire,RFE Ridge,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,Prix_HT,lineaire,RFE Ridge,Cache (MB),Cache (MB),5,0,0.0
+config,Prix_HT,lineaire,RFE Ridge,Cœurs,Cœurs,5,0,0.0
+config,Prix_HT,lineaire,RFE Ridge,Etat_Reconditionne,Etat_Reconditionne,5,5,100.0
+config,Prix_HT,lineaire,RFE Ridge,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 3050 Laptop,5,0,0.0
+config,Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 4060 Laptop,5,1,20.0
+config,Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 4080 Laptop,5,1,20.0
+config,Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 4090 Laptop,5,3,60.0
+config,Prix_HT,lineaire,RFE Ridge,Mois,Mois,5,0,0.0
+config,Prix_HT,lineaire,RFE Ridge,Score CPU,Score CPU,5,5,100.0
+config,Prix_HT,lineaire,RFE Ridge,Score GPU,Score GPU,5,5,100.0
+config,Prix_HT,lineaire,RFE Ridge,TDP (W),TDP (W),5,5,100.0
+config,Prix_HT,lineaire,RFE Ridge,Threads,Threads,5,5,100.0
+config,Prix_HT,lineaire,RFE Ridge,VRAM (GB),VRAM (GB),5,4,80.0
+config,log_Prix_HT,arbres,Corrélation f_regression,CPU,CPU_AMD Ryzen 5 7640U,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,log_Prix_HT,arbres,Corrélation f_regression,CPU,CPU_Intel Core i5-13420H,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,Cache (MB),Cache (MB),5,5,100.0
+config,log_Prix_HT,arbres,Corrélation f_regression,Cœurs,Cœurs,5,5,100.0
+config,log_Prix_HT,arbres,Corrélation f_regression,Etat_Reconditionne,Etat_Reconditionne,5,1,20.0
+config,log_Prix_HT,arbres,Corrélation f_regression,GPU,GPU_AMD Radeon 780M,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,log_Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 3050 Laptop,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4060 Laptop,5,4,80.0
+config,log_Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4080 Laptop,5,1,20.0
+config,log_Prix_HT,arbres,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4090 Laptop,5,1,20.0
+config,log_Prix_HT,arbres,Corrélation f_regression,Mois,Mois,5,0,0.0
+config,log_Prix_HT,arbres,Corrélation f_regression,Score CPU,Score CPU,5,5,100.0
+config,log_Prix_HT,arbres,Corrélation f_regression,Score GPU,Score GPU,5,5,100.0
+config,log_Prix_HT,arbres,Corrélation f_regression,TDP (W),TDP (W),5,5,100.0
+config,log_Prix_HT,arbres,Corrélation f_regression,Threads,Threads,5,5,100.0
+config,log_Prix_HT,arbres,Corrélation f_regression,VRAM (GB),VRAM (GB),5,5,100.0
+config,log_Prix_HT,arbres,Importance RF médiane,CPU,CPU_AMD Ryzen 5 7640U,5,0,0.0
+config,log_Prix_HT,arbres,Importance RF médiane,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,log_Prix_HT,arbres,Importance RF médiane,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,log_Prix_HT,arbres,Importance RF médiane,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,log_Prix_HT,arbres,Importance RF médiane,CPU,CPU_Intel Core i5-13420H,5,0,0.0
+config,log_Prix_HT,arbres,Importance RF médiane,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,log_Prix_HT,arbres,Importance RF médiane,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,log_Prix_HT,arbres,Importance RF médiane,Cache (MB),Cache (MB),5,4,80.0
+config,log_Prix_HT,arbres,Importance RF médiane,Cœurs,Cœurs,5,0,0.0
+config,log_Prix_HT,arbres,Importance RF médiane,Etat_Reconditionne,Etat_Reconditionne,5,5,100.0
+config,log_Prix_HT,arbres,Importance RF médiane,GPU,GPU_AMD Radeon 780M,5,3,60.0
+config,log_Prix_HT,arbres,Importance RF médiane,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,log_Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 3050 Laptop,5,4,80.0
+config,log_Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 4060 Laptop,5,5,100.0
+config,log_Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,log_Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 4080 Laptop,5,1,20.0
+config,log_Prix_HT,arbres,Importance RF médiane,GPU,GPU_NVIDIA RTX 4090 Laptop,5,1,20.0
+config,log_Prix_HT,arbres,Importance RF médiane,Mois,Mois,5,3,60.0
+config,log_Prix_HT,arbres,Importance RF médiane,Score CPU,Score CPU,5,5,100.0
+config,log_Prix_HT,arbres,Importance RF médiane,Score GPU,Score GPU,5,5,100.0
+config,log_Prix_HT,arbres,Importance RF médiane,TDP (W),TDP (W),5,4,80.0
+config,log_Prix_HT,arbres,Importance RF médiane,Threads,Threads,5,5,100.0
+config,log_Prix_HT,arbres,Importance RF médiane,VRAM (GB),VRAM (GB),5,5,100.0
+config,log_Prix_HT,arbres,RFE Ridge,CPU,CPU_AMD Ryzen 5 7640U,5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,CPU,CPU_AMD Ryzen 9 7940HS,5,5,100.0
+config,log_Prix_HT,arbres,RFE Ridge,CPU,CPU_Intel Core i3-1315U,4,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,CPU,CPU_Intel Core i5-13420H,5,5,100.0
+config,log_Prix_HT,arbres,RFE Ridge,CPU,CPU_Intel Core i7-13700H,5,5,100.0
+config,log_Prix_HT,arbres,RFE Ridge,CPU,CPU_Intel Core i9-13900H,5,1,20.0
+config,log_Prix_HT,arbres,RFE Ridge,Cache (MB),Cache (MB),5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,Cœurs,Cœurs,5,5,100.0
+config,log_Prix_HT,arbres,RFE Ridge,Etat_Reconditionne,Etat_Reconditionne,5,5,100.0
+config,log_Prix_HT,arbres,RFE Ridge,GPU,GPU_AMD Radeon 780M,5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,GPU,GPU_Intel Iris Xe,4,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 3050 Laptop,5,5,100.0
+config,log_Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 4060 Laptop,5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 4070 Laptop,4,4,100.0
+config,log_Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 4080 Laptop,5,3,60.0
+config,log_Prix_HT,arbres,RFE Ridge,GPU,GPU_NVIDIA RTX 4090 Laptop,5,2,40.0
+config,log_Prix_HT,arbres,RFE Ridge,Mois,Mois,5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,Score CPU,Score CPU,5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,Score GPU,Score GPU,5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,TDP (W),TDP (W),5,0,0.0
+config,log_Prix_HT,arbres,RFE Ridge,Threads,Threads,5,5,100.0
+config,log_Prix_HT,arbres,RFE Ridge,VRAM (GB),VRAM (GB),5,5,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_Intel Core i5-13420H,5,0,0.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,Cache (MB),Cache (MB),5,5,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,Cœurs,Cœurs,5,5,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,Etat_Reconditionne,Etat_Reconditionne,5,1,20.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 3050 Laptop,5,0,0.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4060 Laptop,5,4,80.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4080 Laptop,5,1,20.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,GPU,GPU_NVIDIA RTX 4090 Laptop,5,1,20.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,Mois,Mois,5,0,0.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,Score CPU,Score CPU,5,5,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,Score GPU,Score GPU,5,5,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,TDP (W),TDP (W),5,5,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,Threads,Threads,5,5,100.0
+config,log_Prix_HT,lineaire,Corrélation f_regression,VRAM (GB),VRAM (GB),5,5,100.0
+config,log_Prix_HT,lineaire,Importance RF médiane,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,log_Prix_HT,lineaire,Importance RF médiane,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,log_Prix_HT,lineaire,Importance RF médiane,CPU,CPU_Intel Core i3-1315U,4,4,100.0
+config,log_Prix_HT,lineaire,Importance RF médiane,CPU,CPU_Intel Core i5-13420H,5,0,0.0
+config,log_Prix_HT,lineaire,Importance RF médiane,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,log_Prix_HT,lineaire,Importance RF médiane,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,log_Prix_HT,lineaire,Importance RF médiane,Cache (MB),Cache (MB),5,4,80.0
+config,log_Prix_HT,lineaire,Importance RF médiane,Cœurs,Cœurs,5,0,0.0
+config,log_Prix_HT,lineaire,Importance RF médiane,Etat_Reconditionne,Etat_Reconditionne,5,5,100.0
+config,log_Prix_HT,lineaire,Importance RF médiane,GPU,GPU_Intel Iris Xe,4,4,100.0
+config,log_Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 3050 Laptop,5,4,80.0
+config,log_Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 4060 Laptop,5,5,100.0
+config,log_Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 4070 Laptop,4,0,0.0
+config,log_Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 4080 Laptop,5,1,20.0
+config,log_Prix_HT,lineaire,Importance RF médiane,GPU,GPU_NVIDIA RTX 4090 Laptop,5,1,20.0
+config,log_Prix_HT,lineaire,Importance RF médiane,Mois,Mois,5,1,20.0
+config,log_Prix_HT,lineaire,Importance RF médiane,Score CPU,Score CPU,5,5,100.0
+config,log_Prix_HT,lineaire,Importance RF médiane,Score GPU,Score GPU,5,5,100.0
+config,log_Prix_HT,lineaire,Importance RF médiane,TDP (W),TDP (W),5,4,80.0
+config,log_Prix_HT,lineaire,Importance RF médiane,Threads,Threads,5,5,100.0
+config,log_Prix_HT,lineaire,Importance RF médiane,VRAM (GB),VRAM (GB),5,5,100.0
+config,log_Prix_HT,lineaire,RFE Ridge,CPU,CPU_AMD Ryzen 7 7840HS,5,0,0.0
+config,log_Prix_HT,lineaire,RFE Ridge,CPU,CPU_AMD Ryzen 9 7940HS,5,0,0.0
+config,log_Prix_HT,lineaire,RFE Ridge,CPU,CPU_Intel Core i3-1315U,4,0,0.0
+config,log_Prix_HT,lineaire,RFE Ridge,CPU,CPU_Intel Core i5-13420H,5,1,20.0
+config,log_Prix_HT,lineaire,RFE Ridge,CPU,CPU_Intel Core i7-13700H,5,0,0.0
+config,log_Prix_HT,lineaire,RFE Ridge,CPU,CPU_Intel Core i9-13900H,5,0,0.0
+config,log_Prix_HT,lineaire,RFE Ridge,Cache (MB),Cache (MB),5,4,80.0
+config,log_Prix_HT,lineaire,RFE Ridge,Cœurs,Cœurs,5,2,40.0
+config,log_Prix_HT,lineaire,RFE Ridge,Etat_Reconditionne,Etat_Reconditionne,5,5,100.0
+config,log_Prix_HT,lineaire,RFE Ridge,GPU,GPU_Intel Iris Xe,4,3,75.0
+config,log_Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 3050 Laptop,5,0,0.0
+config,log_Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 4060 Laptop,5,5,100.0
+config,log_Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 4070 Laptop,4,3,75.0
+config,log_Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 4080 Laptop,5,0,0.0
+config,log_Prix_HT,lineaire,RFE Ridge,GPU,GPU_NVIDIA RTX 4090 Laptop,5,3,60.0
+config,log_Prix_HT,lineaire,RFE Ridge,Mois,Mois,5,0,0.0
+config,log_Prix_HT,lineaire,RFE Ridge,Score CPU,Score CPU,5,5,100.0
+config,log_Prix_HT,lineaire,RFE Ridge,Score GPU,Score GPU,5,5,100.0
+config,log_Prix_HT,lineaire,RFE Ridge,TDP (W),TDP (W),5,5,100.0
+config,log_Prix_HT,lineaire,RFE Ridge,Threads,Threads,5,5,100.0
+config,log_Prix_HT,lineaire,RFE Ridge,VRAM (GB),VRAM (GB),5,4,80.0

@@ -1,0 +1,12 @@
+Sélection,Expérience,Modèle,Variable encodée,Variable source
+Importance RF médiane,log_Prix_HT,Ridge,Score CPU,Score CPU
+Importance RF médiane,log_Prix_HT,Ridge,Threads,Threads
+Importance RF médiane,log_Prix_HT,Ridge,TDP (W),TDP (W)
+Importance RF médiane,log_Prix_HT,Ridge,Cache (MB),Cache (MB)
+Importance RF médiane,log_Prix_HT,Ridge,Score GPU,Score GPU
+Importance RF médiane,log_Prix_HT,Ridge,VRAM (GB),VRAM (GB)
+Importance RF médiane,log_Prix_HT,Ridge,CPU_Intel Core i3-1315U,CPU
+Importance RF médiane,log_Prix_HT,Ridge,GPU_Intel Iris Xe,GPU
+Importance RF médiane,log_Prix_HT,Ridge,GPU_NVIDIA RTX 3050 Laptop,GPU
+Importance RF médiane,log_Prix_HT,Ridge,GPU_NVIDIA RTX 4060 Laptop,GPU
+Importance RF médiane,log_Prix_HT,Ridge,Etat_Reconditionne,Etat_Reconditionne

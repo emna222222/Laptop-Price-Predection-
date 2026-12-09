@@ -1,0 +1,7 @@
+Index_test_partition,Score CPU,Cœurs,Threads,TDP (W),Cache (MB),Score GPU,VRAM (GB),Mois,CPU,GPU,Etat_Reconditionne,Prix_reel_HT_EUR,Prix_predit_HT_EUR,Erreur_absolue_EUR,Erreur_relative_pct,Etat,Tranche_prix_reel,Appreciation,Type_exemple
+2994,8500,6,8,15,10,2500,0,6,Intel Core i3-1315U,Intel Iris Xe,0,602.9752066115702,603.0009765625,0.025769950929770857,0.004273799427771756,Neuf,Entree (<1000 EUR),Tres bonne (<=5%),Meilleure erreur relative
+3601,16000,6,12,28,16,12000,8,8,AMD Ryzen 5 7640U,NVIDIA RTX 4060 Laptop,0,1596.3333333333333,1596.42431640625,0.09098307291674246,0.0056995034192989635,Neuf,Milieu (1000-1999 EUR),Tres bonne (<=5%),Meilleure erreur relative
+1298,16000,6,12,28,16,12000,8,6,AMD Ryzen 5 7640U,NVIDIA RTX 4060 Laptop,0,1596.0573770491803,1596.165283203125,0.1079061539446684,0.006760794160430952,Neuf,Milieu (1000-1999 EUR),Tres bonne (<=5%),Meilleure erreur relative
+107,14500,8,12,45,12,6500,4,9,Intel Core i5-13420H,NVIDIA RTX 3050 Laptop,1,668.00826446281,833.8681640625,165.85989959969004,24.82901910398804,Reconditionne,Entree (<1000 EUR),Erreur elevee (>15%),Plus forte erreur relative
+3797,14500,8,12,45,12,12000,8,5,Intel Core i5-13420H,NVIDIA RTX 4060 Laptop,1,869.2190476190475,1085.6572265625,216.4381789434525,24.900303270656217,Reconditionne,Entree (<1000 EUR),Erreur elevee (>15%),Plus forte erreur relative
+1656,14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1,510.23,656.0682983398438,145.83829833984373,28.58285446560252,Reconditionne,Entree (<1000 EUR),Erreur elevee (>15%),Plus forte erreur relative

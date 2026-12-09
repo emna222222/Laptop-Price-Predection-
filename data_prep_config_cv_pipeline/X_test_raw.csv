@@ -1,0 +1,2770 @@
+Score CPU,Cœurs,Threads,TDP (W),Cache (MB),Score GPU,VRAM (GB),Mois,CPU,GPU,Etat_Reconditionne
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,2,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,2,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,2,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,2,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,2,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,2,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,2,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,2,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,3,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,9,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,9,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,9,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,4,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,4,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,4,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,4,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,4,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,4,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+24000,8,16,54,16,28000,16,10,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,10,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,10,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,10,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,5,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+22000,14,20,45,24,22000,12,7,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,7,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,7,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,7,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+28000,14,20,45,24,16000,8,1,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,1,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,1,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,1,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+27000,8,16,54,16,5000,0,1,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,1,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,1,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,1,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,10,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,10,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,10,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,2,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+27000,8,16,54,16,5000,0,4,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,4,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,4,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,4,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,9,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,9,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,7,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,9,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,9,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,9,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+27000,8,16,54,16,5000,0,11,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,11,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,10,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,11,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,10,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,11,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,11,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,10,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,11,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,8,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,8,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,8,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,8,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,8,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,8,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,3,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,3,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,3,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,12,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,9,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,7,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,10,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,7,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,10,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,3,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,10,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,10,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,11,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+27000,8,16,54,16,5000,0,12,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,12,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,12,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,2,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,2,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,6,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+22000,14,20,45,24,22000,12,2,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,2,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,11,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,3,Apple M3,Apple M3 GPU (10 cœurs),0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,4,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,4,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,4,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,4,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,5,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,4,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,4,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,9,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,3,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+22000,14,20,45,24,22000,12,9,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,9,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,9,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,6,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,5,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,9,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,8,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,1,Intel Core i5-13420H,Intel Iris Xe,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,8,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,9,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,10,Intel Core i5-13420H,Intel Iris Xe,1
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,1
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+22000,14,20,45,24,22000,12,1,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,2,Apple M3,Apple M3 GPU (10 cœurs),1
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,5,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,5,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,5,AMD Ryzen 9 7940HS,AMD Radeon 780M,1
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,3,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+27000,8,16,54,16,5000,0,5,AMD Ryzen 9 7940HS,AMD Radeon 780M,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,6,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,3,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,1,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,8,Apple M3,Apple M3 GPU (10 cœurs),0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),1
+26000,8,8,20,20,9500,0,4,Apple M3,Apple M3 GPU (10 cœurs),0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,7,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,1
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,6,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+24000,8,16,54,16,28000,16,12,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,0
+14500,8,12,45,12,2500,0,12,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,2,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,7,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,11,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,4,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,1
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+14500,8,12,45,12,2500,0,5,Intel Core i5-13420H,Intel Iris Xe,0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,5,Apple M3,Apple M3 GPU (10 cœurs),0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,7,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,12,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+26000,8,8,20,20,9500,0,10,Apple M3,Apple M3 GPU (10 cœurs),0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,1
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0
+28000,14,20,45,24,16000,8,8,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,0

@@ -1,0 +1,9 @@
+CPU,Erreur abs (€),Erreur relative (%),Nb lignes
+Intel Core i9-13900H,141.56,6.25,77
+AMD Ryzen 7 7840HS,128.13,5.47,143
+AMD Ryzen 9 7940HS,123.01,4.98,113
+Intel Core i7-13700H,110.25,4.94,114
+Apple M3,86.38,4.84,55
+AMD Ryzen 5 7640U,60.18,5.12,1211
+Intel Core i5-13420H,55.1,5.28,1146
+Intel Core i3-1315U,27.14,5.22,1144

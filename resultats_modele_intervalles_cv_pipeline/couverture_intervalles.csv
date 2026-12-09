@@ -1,0 +1,12 @@
+Groupe,Nb lignes,Couverture brute (%),Couverture calibrée (%),Largeur brute moyenne (€),Largeur calibrée moyenne (€),Interprétation
+Global,4003,89.01,89.06,217.48,217.7,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+État = Neuf,2903,89.01,89.08,198.62,198.84,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+État = Reconditionné,1100,89.0,89.0,267.25,267.47,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+CPU = AMD Ryzen 5 7640U,1211,89.18,89.18,214.34,214.55,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+CPU = AMD Ryzen 7 7840HS,143,85.31,85.31,608.6,608.82,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+CPU = AMD Ryzen 9 7940HS,113,90.27,90.27,547.66,547.87,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+CPU = Apple M3,55,92.73,92.73,333.9,334.11,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+CPU = Intel Core i3-1315U,1144,89.42,89.51,99.51,99.73,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+CPU = Intel Core i5-13420H,1146,88.74,88.83,200.52,200.73,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+CPU = Intel Core i7-13700H,114,89.47,89.47,488.16,488.37,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+CPU = Intel Core i9-13900H,77,85.71,85.71,577.34,577.56,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes

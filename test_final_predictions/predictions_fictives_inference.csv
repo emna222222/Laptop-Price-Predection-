@@ -1,0 +1,4 @@
+Profil_fictif,Score CPU,Cœurs,Threads,TDP (W),Cache (MB),Score GPU,VRAM (GB),Mois,CPU,GPU,Etat_Reconditionne,Prix_predit_HT_EUR,Prix_reel
+Profil fictif technique bas,8670.0,6,8,15,10,2550.0,0,3,Intel Core i3-1315U,Intel Iris Xe,0,604.3631591796875,Inconnu - aucune evaluation de precision possible
+Profil fictif technique moyen,16160.0,6,12,28,16,5150.0,0,6,AMD Ryzen 5 7640U,AMD Radeon 780M,1,761.96435546875,Inconnu - aucune evaluation de precision possible
+Profil fictif technique eleve,26780.0,8,8,20,20,9690.0,0,9,Apple M3,Apple M3 GPU (10 cœurs),0,2053.767822265625,Inconnu - aucune evaluation de precision possible

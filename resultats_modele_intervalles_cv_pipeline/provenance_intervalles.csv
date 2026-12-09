@@ -1,0 +1,16 @@
+Clé,Valeur
+Scénario,modele
+Partitions,C:\Users\emna2\OneDrive\Desktop\LaptopPricePrediction\data_prep_modele_cv_pipeline
+Modèle ponctuel et prédictions,C:\Users\emna2\OneDrive\Desktop\LaptopPricePrediction\resultats_modele_cv_pipeline
+Sorties d'intervalles,C:\Users\emna2\OneDrive\Desktop\LaptopPricePrediction\resultats_modele_intervalles_cv_pipeline
+Niveau nominal (%),90.0
+Groupes fit,1280
+Groupes calibration,320
+Groupes test,400
+Correction CQR ligne brute (€),0.10605999242250164
+Correction CQR ligne appliquée (€),0.10605999242250164
+Rang conforme ligne,2915
+Méthode d'interprétation,CQR ligne; garantie marginale conditionnée à l'échangeabilité des lignes
+Correction CQR max-groupe brute (€),24.665738799656083
+Correction CQR max-groupe appliquée (€),24.665738799656083
+Rang conforme groupe,289.0

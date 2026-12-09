@@ -1,0 +1,12 @@
+Groupe,Nb lignes,Couverture brute (%),Couverture calibrée (%),Largeur brute moyenne (€),Largeur calibrée moyenne (€),Interprétation
+Global,2769,21.99,36.84,254.34,670.64,Exploratoire; aucune garantie de couverture à 90 %
+État = Neuf,1985,23.02,35.31,251.02,667.33,Exploratoire; aucune garantie de couverture à 90 %
+État = Reconditionné,784,19.39,40.69,262.72,679.03,Exploratoire; aucune garantie de couverture à 90 %
+CPU = AMD Ryzen 7 7840HS,123,82.93,98.37,867.02,1283.33,Exploratoire; aucune garantie de couverture à 90 %
+CPU = AMD Ryzen 9 7940HS,78,96.15,100.0,609.73,1026.03,Exploratoire; aucune garantie de couverture à 90 %
+CPU = CPU inconnu du train,520,44.81,94.42,448.5,864.8,Exploratoire; aucune garantie de couverture à 90 %
+CPU = Intel Core i5-13420H,1805,0.0,4.82,106.58,522.89,Exploratoire; aucune garantie de couverture à 90 %
+CPU = Intel Core i7-13700H,125,71.2,100.0,544.43,960.74,Exploratoire; aucune garantie de couverture à 90 %
+CPU = Intel Core i9-13900H,118,93.22,100.0,478.01,894.32,Exploratoire; aucune garantie de couverture à 90 %
+Composants = CPU et GPU connus,2249,16.72,23.52,209.44,625.75,Exploratoire; aucune garantie de couverture à 90 %
+Composants = CPU et GPU inédits,520,44.81,94.42,448.5,864.8,Exploratoire; aucune garantie de couverture à 90 %

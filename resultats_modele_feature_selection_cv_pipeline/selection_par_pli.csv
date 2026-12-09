@@ -1,0 +1,1441 @@
+Scénario,Expérience,Prétraitement,Sélecteur,Pli,Variable encodée,Variable source,Sélectionnée
+modele,Prix_HT,lineaire,Corrélation f_regression,1,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,Threads,Threads,True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,Mois,Mois,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,1,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,1,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Importance RF médiane,1,Threads,Threads,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Importance RF médiane,1,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Importance RF médiane,1,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,1,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Importance RF médiane,1,Mois,Mois,True
+modele,Prix_HT,lineaire,Importance RF médiane,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,1,CPU_Intel Core i5-13420H,CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,1,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,1,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,RFE Ridge,1,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,1,Cœurs,Cœurs,False
+modele,Prix_HT,lineaire,RFE Ridge,1,Threads,Threads,False
+modele,Prix_HT,lineaire,RFE Ridge,1,TDP (W),TDP (W),False
+modele,Prix_HT,lineaire,RFE Ridge,1,Cache (MB),Cache (MB),False
+modele,Prix_HT,lineaire,RFE Ridge,1,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,1,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,RFE Ridge,1,Mois,Mois,False
+modele,Prix_HT,lineaire,RFE Ridge,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,1,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,1,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,1,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,1,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,1,CPU_Intel Core i9-13900H,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,1,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 3050 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 4080 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,1,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,Threads,Threads,True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,Mois,Mois,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,2,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,2,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Importance RF médiane,2,Threads,Threads,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Importance RF médiane,2,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Importance RF médiane,2,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,2,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Importance RF médiane,2,Mois,Mois,True
+modele,Prix_HT,lineaire,Importance RF médiane,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,2,CPU_Intel Core i5-13420H,CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,2,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,2,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,RFE Ridge,2,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,2,Cœurs,Cœurs,False
+modele,Prix_HT,lineaire,RFE Ridge,2,Threads,Threads,False
+modele,Prix_HT,lineaire,RFE Ridge,2,TDP (W),TDP (W),False
+modele,Prix_HT,lineaire,RFE Ridge,2,Cache (MB),Cache (MB),False
+modele,Prix_HT,lineaire,RFE Ridge,2,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,2,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,RFE Ridge,2,Mois,Mois,False
+modele,Prix_HT,lineaire,RFE Ridge,2,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,2,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,2,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,2,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,2,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,2,CPU_Intel Core i9-13900H,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,2,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 3050 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,2,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,Threads,Threads,True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,Mois,Mois,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,3,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,3,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Importance RF médiane,3,Threads,Threads,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Importance RF médiane,3,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Importance RF médiane,3,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,3,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Importance RF médiane,3,Mois,Mois,True
+modele,Prix_HT,lineaire,Importance RF médiane,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,3,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,3,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,RFE Ridge,3,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,3,Cœurs,Cœurs,False
+modele,Prix_HT,lineaire,RFE Ridge,3,Threads,Threads,False
+modele,Prix_HT,lineaire,RFE Ridge,3,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,RFE Ridge,3,Cache (MB),Cache (MB),False
+modele,Prix_HT,lineaire,RFE Ridge,3,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,3,VRAM (GB),VRAM (GB),False
+modele,Prix_HT,lineaire,RFE Ridge,3,Mois,Mois,False
+modele,Prix_HT,lineaire,RFE Ridge,3,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,3,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,3,CPU_Apple M3,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,3,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,3,CPU_Intel Core i5-13420H,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,3,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,3,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,3,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,3,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,3,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,Threads,Threads,True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,Mois,Mois,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,4,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,Threads,Threads,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Importance RF médiane,4,Cache (MB),Cache (MB),False
+modele,Prix_HT,lineaire,Importance RF médiane,4,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Importance RF médiane,4,Mois,Mois,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,CPU_Intel Core i5-13420H,CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,4,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,RFE Ridge,4,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,4,Cœurs,Cœurs,False
+modele,Prix_HT,lineaire,RFE Ridge,4,Threads,Threads,False
+modele,Prix_HT,lineaire,RFE Ridge,4,TDP (W),TDP (W),False
+modele,Prix_HT,lineaire,RFE Ridge,4,Cache (MB),Cache (MB),False
+modele,Prix_HT,lineaire,RFE Ridge,4,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,4,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,RFE Ridge,4,Mois,Mois,False
+modele,Prix_HT,lineaire,RFE Ridge,4,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,4,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,4,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,4,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,4,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,4,CPU_Intel Core i9-13900H,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,4,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 3050 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,4,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,Threads,Threads,True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,TDP (W),TDP (W),True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,Mois,Mois,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,Corrélation f_regression,5,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,Cœurs,Cœurs,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,Threads,Threads,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,TDP (W),TDP (W),False
+modele,Prix_HT,lineaire,Importance RF médiane,5,Cache (MB),Cache (MB),True
+modele,Prix_HT,lineaire,Importance RF médiane,5,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,lineaire,Importance RF médiane,5,Mois,Mois,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,CPU_Apple M3,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 4070 Laptop,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,Importance RF médiane,5,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,lineaire,RFE Ridge,5,Score CPU,Score CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,5,Cœurs,Cœurs,True
+modele,Prix_HT,lineaire,RFE Ridge,5,Threads,Threads,False
+modele,Prix_HT,lineaire,RFE Ridge,5,TDP (W),TDP (W),False
+modele,Prix_HT,lineaire,RFE Ridge,5,Cache (MB),Cache (MB),False
+modele,Prix_HT,lineaire,RFE Ridge,5,Score GPU,Score GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,5,VRAM (GB),VRAM (GB),False
+modele,Prix_HT,lineaire,RFE Ridge,5,Mois,Mois,False
+modele,Prix_HT,lineaire,RFE Ridge,5,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,5,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,5,CPU_Apple M3,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,5,CPU_Intel Core i3-1315U,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,5,CPU_Intel Core i5-13420H,CPU,True
+modele,Prix_HT,lineaire,RFE Ridge,5,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,5,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,lineaire,RFE Ridge,5,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,5,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,lineaire,RFE Ridge,5,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,Corrélation f_regression,1,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,1,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,GPU_AMD Radeon 780M,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,1,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,1,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Corrélation f_regression,1,Threads,Threads,True
+modele,Prix_HT,arbres,Corrélation f_regression,1,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Corrélation f_regression,1,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Corrélation f_regression,1,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,1,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Corrélation f_regression,1,Mois,Mois,False
+modele,Prix_HT,arbres,Corrélation f_regression,1,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,arbres,Importance RF médiane,1,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,1,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,GPU_AMD Radeon 780M,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,1,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,1,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Importance RF médiane,1,Threads,Threads,True
+modele,Prix_HT,arbres,Importance RF médiane,1,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Importance RF médiane,1,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Importance RF médiane,1,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,1,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Importance RF médiane,1,Mois,Mois,True
+modele,Prix_HT,arbres,Importance RF médiane,1,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,RFE Ridge,1,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,CPU_Apple M3,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,CPU_Intel Core i7-13700H,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,GPU_AMD Radeon 780M,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 3050 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,Score CPU,Score CPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,Cœurs,Cœurs,False
+modele,Prix_HT,arbres,RFE Ridge,1,Threads,Threads,False
+modele,Prix_HT,arbres,RFE Ridge,1,TDP (W),TDP (W),False
+modele,Prix_HT,arbres,RFE Ridge,1,Cache (MB),Cache (MB),False
+modele,Prix_HT,arbres,RFE Ridge,1,Score GPU,Score GPU,False
+modele,Prix_HT,arbres,RFE Ridge,1,VRAM (GB),VRAM (GB),False
+modele,Prix_HT,arbres,RFE Ridge,1,Mois,Mois,False
+modele,Prix_HT,arbres,RFE Ridge,1,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,Corrélation f_regression,2,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,2,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,GPU_AMD Radeon 780M,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,2,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,2,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Corrélation f_regression,2,Threads,Threads,True
+modele,Prix_HT,arbres,Corrélation f_regression,2,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Corrélation f_regression,2,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Corrélation f_regression,2,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,2,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Corrélation f_regression,2,Mois,Mois,False
+modele,Prix_HT,arbres,Corrélation f_regression,2,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,arbres,Importance RF médiane,2,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,2,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,GPU_AMD Radeon 780M,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,2,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,2,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Importance RF médiane,2,Threads,Threads,False
+modele,Prix_HT,arbres,Importance RF médiane,2,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Importance RF médiane,2,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Importance RF médiane,2,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,2,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Importance RF médiane,2,Mois,Mois,True
+modele,Prix_HT,arbres,Importance RF médiane,2,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,RFE Ridge,2,CPU_AMD Ryzen 5 7640U,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,CPU_Intel Core i5-13420H,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,GPU_AMD Radeon 780M,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 3050 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 4070 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 4080 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,2,Score CPU,Score CPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,Cœurs,Cœurs,False
+modele,Prix_HT,arbres,RFE Ridge,2,Threads,Threads,False
+modele,Prix_HT,arbres,RFE Ridge,2,TDP (W),TDP (W),False
+modele,Prix_HT,arbres,RFE Ridge,2,Cache (MB),Cache (MB),False
+modele,Prix_HT,arbres,RFE Ridge,2,Score GPU,Score GPU,False
+modele,Prix_HT,arbres,RFE Ridge,2,VRAM (GB),VRAM (GB),False
+modele,Prix_HT,arbres,RFE Ridge,2,Mois,Mois,False
+modele,Prix_HT,arbres,RFE Ridge,2,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,Corrélation f_regression,3,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,3,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,GPU_AMD Radeon 780M,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,3,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,3,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Corrélation f_regression,3,Threads,Threads,True
+modele,Prix_HT,arbres,Corrélation f_regression,3,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Corrélation f_regression,3,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Corrélation f_regression,3,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,3,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Corrélation f_regression,3,Mois,Mois,False
+modele,Prix_HT,arbres,Corrélation f_regression,3,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,arbres,Importance RF médiane,3,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,3,CPU_Intel Core i5-13420H,CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,3,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,GPU_AMD Radeon 780M,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,3,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,3,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Importance RF médiane,3,Threads,Threads,True
+modele,Prix_HT,arbres,Importance RF médiane,3,TDP (W),TDP (W),False
+modele,Prix_HT,arbres,Importance RF médiane,3,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Importance RF médiane,3,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,3,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Importance RF médiane,3,Mois,Mois,True
+modele,Prix_HT,arbres,Importance RF médiane,3,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,RFE Ridge,3,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,3,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,3,CPU_Apple M3,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,3,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,3,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,CPU_Intel Core i7-13700H,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,3,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,GPU_AMD Radeon 780M,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,Prix_HT,arbres,RFE Ridge,3,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 3050 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,Score CPU,Score CPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,Cœurs,Cœurs,False
+modele,Prix_HT,arbres,RFE Ridge,3,Threads,Threads,False
+modele,Prix_HT,arbres,RFE Ridge,3,TDP (W),TDP (W),False
+modele,Prix_HT,arbres,RFE Ridge,3,Cache (MB),Cache (MB),False
+modele,Prix_HT,arbres,RFE Ridge,3,Score GPU,Score GPU,False
+modele,Prix_HT,arbres,RFE Ridge,3,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,RFE Ridge,3,Mois,Mois,False
+modele,Prix_HT,arbres,RFE Ridge,3,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,Corrélation f_regression,4,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,4,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,GPU_AMD Radeon 780M,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,4,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,4,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Corrélation f_regression,4,Threads,Threads,True
+modele,Prix_HT,arbres,Corrélation f_regression,4,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Corrélation f_regression,4,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Corrélation f_regression,4,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,4,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Corrélation f_regression,4,Mois,Mois,False
+modele,Prix_HT,arbres,Corrélation f_regression,4,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,arbres,Importance RF médiane,4,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,4,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,GPU_AMD Radeon 780M,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,4,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,4,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Importance RF médiane,4,Threads,Threads,True
+modele,Prix_HT,arbres,Importance RF médiane,4,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Importance RF médiane,4,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Importance RF médiane,4,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,4,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Importance RF médiane,4,Mois,Mois,True
+modele,Prix_HT,arbres,Importance RF médiane,4,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,RFE Ridge,4,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,CPU_Apple M3,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,CPU_Intel Core i7-13700H,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,GPU_AMD Radeon 780M,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 3050 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,Score CPU,Score CPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,Cœurs,Cœurs,False
+modele,Prix_HT,arbres,RFE Ridge,4,Threads,Threads,False
+modele,Prix_HT,arbres,RFE Ridge,4,TDP (W),TDP (W),False
+modele,Prix_HT,arbres,RFE Ridge,4,Cache (MB),Cache (MB),False
+modele,Prix_HT,arbres,RFE Ridge,4,Score GPU,Score GPU,False
+modele,Prix_HT,arbres,RFE Ridge,4,VRAM (GB),VRAM (GB),False
+modele,Prix_HT,arbres,RFE Ridge,4,Mois,Mois,False
+modele,Prix_HT,arbres,RFE Ridge,4,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,Corrélation f_regression,5,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,5,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,GPU_AMD Radeon 780M,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,5,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,5,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Corrélation f_regression,5,Threads,Threads,True
+modele,Prix_HT,arbres,Corrélation f_regression,5,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Corrélation f_regression,5,Cache (MB),Cache (MB),True
+modele,Prix_HT,arbres,Corrélation f_regression,5,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Corrélation f_regression,5,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Corrélation f_regression,5,Mois,Mois,False
+modele,Prix_HT,arbres,Corrélation f_regression,5,Etat_Reconditionne,Etat_Reconditionne,False
+modele,Prix_HT,arbres,Importance RF médiane,5,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,CPU_Apple M3,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,5,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,CPU_Intel Core i7-13700H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,GPU_AMD Radeon 780M,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,5,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,GPU_Intel Iris Xe,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 4080 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,5,Score CPU,Score CPU,True
+modele,Prix_HT,arbres,Importance RF médiane,5,Cœurs,Cœurs,True
+modele,Prix_HT,arbres,Importance RF médiane,5,Threads,Threads,False
+modele,Prix_HT,arbres,Importance RF médiane,5,TDP (W),TDP (W),True
+modele,Prix_HT,arbres,Importance RF médiane,5,Cache (MB),Cache (MB),False
+modele,Prix_HT,arbres,Importance RF médiane,5,Score GPU,Score GPU,True
+modele,Prix_HT,arbres,Importance RF médiane,5,VRAM (GB),VRAM (GB),True
+modele,Prix_HT,arbres,Importance RF médiane,5,Mois,Mois,True
+modele,Prix_HT,arbres,Importance RF médiane,5,Etat_Reconditionne,Etat_Reconditionne,True
+modele,Prix_HT,arbres,RFE Ridge,5,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,CPU_Apple M3,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,CPU_Intel Core i3-1315U,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,CPU_Intel Core i5-13420H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,CPU_Intel Core i7-13700H,CPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,CPU_Intel Core i9-13900H,CPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,GPU_AMD Radeon 780M,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,GPU_Intel Iris Xe,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 3050 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,Prix_HT,arbres,RFE Ridge,5,Score CPU,Score CPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,Cœurs,Cœurs,False
+modele,Prix_HT,arbres,RFE Ridge,5,Threads,Threads,False
+modele,Prix_HT,arbres,RFE Ridge,5,TDP (W),TDP (W),False
+modele,Prix_HT,arbres,RFE Ridge,5,Cache (MB),Cache (MB),False
+modele,Prix_HT,arbres,RFE Ridge,5,Score GPU,Score GPU,False
+modele,Prix_HT,arbres,RFE Ridge,5,VRAM (GB),VRAM (GB),False
+modele,Prix_HT,arbres,RFE Ridge,5,Mois,Mois,False
+modele,Prix_HT,arbres,RFE Ridge,5,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,1,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,1,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,Cœurs,Cœurs,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,Threads,Threads,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,TDP (W),TDP (W),False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,Mois,Mois,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,CPU_Intel Core i9-13900H,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,1,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,1,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,2,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,2,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,Cœurs,Cœurs,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,Threads,Threads,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,TDP (W),TDP (W),False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,Mois,Mois,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,CPU_Intel Core i9-13900H,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,2,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,2,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,3,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,3,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,Cœurs,Cœurs,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,Threads,Threads,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,TDP (W),TDP (W),False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,Mois,Mois,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,CPU_Intel Core i9-13900H,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,3,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,3,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,4,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,4,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,Cœurs,Cœurs,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,Threads,Threads,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,TDP (W),TDP (W),False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,Mois,Mois,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,CPU_Intel Core i9-13900H,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,4,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,4,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Corrélation f_regression,5,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,Cœurs,Cœurs,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,Threads,Threads,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,TDP (W),TDP (W),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,Mois,Mois,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,Importance RF médiane,5,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,Score CPU,Score CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,Cœurs,Cœurs,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,Threads,Threads,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,TDP (W),TDP (W),False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,Score GPU,Score GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,Mois,Mois,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,CPU_Intel Core i9-13900H,CPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,lineaire,RFE Ridge,5,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,log_Prix_HT,lineaire,RFE Ridge,5,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,GPU_AMD Radeon 780M,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,Threads,Threads,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,Mois,Mois,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,1,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,GPU_AMD Radeon 780M,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,1,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,Threads,Threads,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,Mois,Mois,True
+modele,log_Prix_HT,arbres,Importance RF médiane,1,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,CPU_Intel Core i7-13700H,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,GPU_Intel Iris Xe,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 4070 Laptop,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,1,Score CPU,Score CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,Cœurs,Cœurs,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,Threads,Threads,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,TDP (W),TDP (W),False
+modele,log_Prix_HT,arbres,RFE Ridge,1,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,arbres,RFE Ridge,1,Score GPU,Score GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,VRAM (GB),VRAM (GB),False
+modele,log_Prix_HT,arbres,RFE Ridge,1,Mois,Mois,False
+modele,log_Prix_HT,arbres,RFE Ridge,1,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,GPU_AMD Radeon 780M,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,Threads,Threads,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,Mois,Mois,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,2,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,Threads,Threads,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,2,Mois,Mois,False
+modele,log_Prix_HT,arbres,Importance RF médiane,2,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,CPU_Intel Core i7-13700H,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,GPU_Intel Iris Xe,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 4070 Laptop,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,Score CPU,Score CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,Cœurs,Cœurs,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,Threads,Threads,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,TDP (W),TDP (W),False
+modele,log_Prix_HT,arbres,RFE Ridge,2,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,arbres,RFE Ridge,2,Score GPU,Score GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,RFE Ridge,2,Mois,Mois,False
+modele,log_Prix_HT,arbres,RFE Ridge,2,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,GPU_AMD Radeon 780M,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,Threads,Threads,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,Mois,Mois,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,3,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,Threads,Threads,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,3,Mois,Mois,False
+modele,log_Prix_HT,arbres,Importance RF médiane,3,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,CPU_Intel Core i7-13700H,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,GPU_Intel Iris Xe,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 4070 Laptop,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,GPU_NVIDIA RTX 4090 Laptop,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,3,Score CPU,Score CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,Cœurs,Cœurs,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,Threads,Threads,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,TDP (W),TDP (W),False
+modele,log_Prix_HT,arbres,RFE Ridge,3,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,arbres,RFE Ridge,3,Score GPU,Score GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,VRAM (GB),VRAM (GB),False
+modele,log_Prix_HT,arbres,RFE Ridge,3,Mois,Mois,False
+modele,log_Prix_HT,arbres,RFE Ridge,3,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,GPU_AMD Radeon 780M,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,Threads,Threads,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,Mois,Mois,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,4,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,Threads,Threads,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,4,Mois,Mois,False
+modele,log_Prix_HT,arbres,Importance RF médiane,4,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,CPU_Intel Core i7-13700H,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,GPU_Intel Iris Xe,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 4070 Laptop,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,Score CPU,Score CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,Cœurs,Cœurs,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,Threads,Threads,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,TDP (W),TDP (W),False
+modele,log_Prix_HT,arbres,RFE Ridge,4,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,arbres,RFE Ridge,4,Score GPU,Score GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,RFE Ridge,4,Mois,Mois,False
+modele,log_Prix_HT,arbres,RFE Ridge,4,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,GPU_AMD Radeon 780M,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,Threads,Threads,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,Mois,Mois,False
+modele,log_Prix_HT,arbres,Corrélation f_regression,5,Etat_Reconditionne,Etat_Reconditionne,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,CPU_AMD Ryzen 7 7840HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,CPU_AMD Ryzen 9 7940HS,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,CPU_Apple M3,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,CPU_Intel Core i5-13420H,CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,CPU_Intel Core i7-13700H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,GPU_Apple M3 GPU (10 cœurs),GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,GPU_Intel Iris Xe,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 4060 Laptop,GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 4070 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,Score CPU,Score CPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,Cœurs,Cœurs,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,Threads,Threads,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,TDP (W),TDP (W),True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,Cache (MB),Cache (MB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,Score GPU,Score GPU,True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,Importance RF médiane,5,Mois,Mois,False
+modele,log_Prix_HT,arbres,Importance RF médiane,5,Etat_Reconditionne,Etat_Reconditionne,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,CPU_AMD Ryzen 5 7640U,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,CPU_AMD Ryzen 7 7840HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,CPU_AMD Ryzen 9 7940HS,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,CPU_Apple M3,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,CPU_Intel Core i3-1315U,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,CPU_Intel Core i5-13420H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,CPU_Intel Core i7-13700H,CPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,CPU_Intel Core i9-13900H,CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,GPU_AMD Radeon 780M,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,GPU_Apple M3 GPU (10 cœurs),GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,GPU_Intel Iris Xe,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 3050 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 4060 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 4070 Laptop,GPU,True
+modele,log_Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 4080 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,GPU_NVIDIA RTX 4090 Laptop,GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,Score CPU,Score CPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,Cœurs,Cœurs,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,Threads,Threads,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,TDP (W),TDP (W),False
+modele,log_Prix_HT,arbres,RFE Ridge,5,Cache (MB),Cache (MB),False
+modele,log_Prix_HT,arbres,RFE Ridge,5,Score GPU,Score GPU,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,VRAM (GB),VRAM (GB),True
+modele,log_Prix_HT,arbres,RFE Ridge,5,Mois,Mois,False
+modele,log_Prix_HT,arbres,RFE Ridge,5,Etat_Reconditionne,Etat_Reconditionne,True

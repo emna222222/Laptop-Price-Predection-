@@ -1,0 +1,7 @@
+Groupe,Nb lignes,Couverture CQR ligne (%),Largeur CQR ligne moyenne (€),Statut composants,CPU,GPU,CPU connu du fit,GPU connu du fit,Interprétation
+AMD Ryzen 7 7840HS | NVIDIA RTX 4090 Laptop,123,98.37,1283.33,CPU et GPU connus,AMD Ryzen 7 7840HS,NVIDIA RTX 4090 Laptop,True,True,"Exploratoire; groupe test inédit, couverture descriptive uniquement"
+AMD Ryzen 9 7940HS | AMD Radeon 780M,78,100.0,1026.03,CPU et GPU connus,AMD Ryzen 9 7940HS,AMD Radeon 780M,True,True,"Exploratoire; groupe test inédit, couverture descriptive uniquement"
+Apple M3 | Apple M3 GPU (10 cœurs),520,94.42,864.8,CPU et GPU inédits,Apple M3,Apple M3 GPU (10 cœurs),False,False,"Exploratoire; groupe test inédit, couverture descriptive uniquement"
+Intel Core i5-13420H | Intel Iris Xe,1805,4.82,522.89,CPU et GPU connus,Intel Core i5-13420H,Intel Iris Xe,True,True,"Exploratoire; groupe test inédit, couverture descriptive uniquement"
+Intel Core i7-13700H | NVIDIA RTX 4080 Laptop,125,100.0,960.74,CPU et GPU connus,Intel Core i7-13700H,NVIDIA RTX 4080 Laptop,True,True,"Exploratoire; groupe test inédit, couverture descriptive uniquement"
+Intel Core i9-13900H | NVIDIA RTX 4070 Laptop,118,100.0,894.32,CPU et GPU connus,Intel Core i9-13900H,NVIDIA RTX 4070 Laptop,True,True,"Exploratoire; groupe test inédit, couverture descriptive uniquement"

@@ -1,0 +1,5 @@
+Tranche de prix prédit,Prix prédit moyen (€),Biais moyen (€),MAE (€),Erreur relative (%),Nb lignes
+T1 (bas),546.82,-0.05,27.25,5.3,1055
+T2,853.33,3.09,51.98,6.18,952
+T3,1217.36,0.01,59.06,4.89,1018
+T4 (haut),2031.77,-4.6,91.17,4.52,978

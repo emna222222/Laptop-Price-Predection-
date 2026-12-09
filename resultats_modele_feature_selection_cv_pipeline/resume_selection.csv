@@ -1,0 +1,3 @@
+Scénario,Type,Sélection,Expérience,Modèle,MAE validation croisée (€),MAE test (€),RMSE test (€),R2 test,MAPE test (%),Meilleurs paramètres
+modele,Référence toutes caractéristiques,Toutes les caractéristiques,Prix_HT,XGBoost,57.01883087616047,56.83593795884095,76.23965717128158,0.9861506883835587,5.215691722092107,"{'modele__learning_rate': 0.05, 'modele__max_depth': 3}"
+modele,"Meilleure sélection, choisie par CV",Importance RF médiane,log_Prix_HT,XGBoost,56.97435109358842,56.699392669811516,75.95490916032306,0.98625394696735,5.18737432163967,"{'regressor__modele__learning_rate': 0.05, 'regressor__modele__max_depth': 3}"

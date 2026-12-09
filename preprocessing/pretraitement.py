@@ -20,7 +20,7 @@ Nouveautés par rapport à la version précédente :
   - diagnostic : nombre de lignes distinctes et de configurations CPU+GPU communes train/test
 """
 
-import os
+from pathlib import Path
 
 import joblib
 import numpy as np
@@ -32,13 +32,14 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 # ----------------------------------------------------------------------------
 # PARAMÈTRES (à modifier si besoin)
 # ----------------------------------------------------------------------------
-INPUT_FILE = "../dataset_2026.csv"
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+INPUT_FILE = PROJECT_ROOT / "data" / "dataset_2026.csv"
 SEED = 42
 TEST_SIZE = 0.20
 # "modele" : groupes = ID_Modèle (scénario principal)
 # "config" : groupes = combinaison CPU + GPU (test strict : configurations jamais vues)
 GROUP_BY = "config"
-OUTPUT_DIR = f"data_prep_{GROUP_BY}"
+OUTPUT_DIR = PROJECT_ROOT / f"data_prep_{GROUP_BY}_cv_pipeline"
 
 COL_DATE = "Date de sortie ou de collecte du prix"
 COL_PRIX = "Prix (€)"
@@ -49,7 +50,7 @@ NUM_COLS = ["Score CPU", "Cœurs", "Threads", "TDP (W)", "Cache (MB)",
 CAT_COLS = ["CPU", "GPU"]          # variables texte -> One-Hot
 BIN_COLS = ["Etat_Reconditionne"]  # variable binaire (0/1)
 
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # ----------------------------------------------------------------------------
 # 1. CHARGEMENT
@@ -129,6 +130,9 @@ print(f"Lignes distinctes dans X_train : {X_train.drop_duplicates().shape[0]} / 
 # ----------------------------------------------------------------------------
 # 5. ENCODAGE + NORMALISATION (apprentissage sur le TRAIN uniquement)
 # ----------------------------------------------------------------------------
+# Les matrices transformees restent exportees pour compatibilite.
+# La recherche de modeles lit les partitions brutes et ajuste les transformations
+# dans chaque pli de validation croisee.
 # a) Version NON normalisée -> arbres (Random Forest, Gradient Boosting, XGBoost)
 prep_arbres = ColumnTransformer(
     [("cat", OneHotEncoder(handle_unknown="ignore", sparse_output=False), CAT_COLS)],
@@ -158,8 +162,10 @@ print("Colonnes (arbres) :", list(X_train_arbres.columns))
 # 6. SAUVEGARDE
 # ----------------------------------------------------------------------------
 def chemin(nom):
-    return os.path.join(OUTPUT_DIR, nom)
+    return OUTPUT_DIR / nom
 
+X_train.to_csv(chemin("X_train_raw.csv"), index=False, encoding="utf-8")
+X_test.to_csv(chemin("X_test_raw.csv"), index=False, encoding="utf-8")
 X_train_arbres.to_csv(chemin("X_train.csv"), index=False, encoding="utf-8")
 X_test_arbres.to_csv(chemin("X_test.csv"), index=False, encoding="utf-8")
 X_train_lin.to_csv(chemin("X_train_scaled.csv"), index=False, encoding="utf-8")
@@ -176,6 +182,7 @@ joblib.dump(prep_arbres, chemin("prep_arbres.joblib"))
 joblib.dump(prep_lineaire, chemin("prep_lineaire.joblib"))
 
 print(f"\nFichiers créés dans '{OUTPUT_DIR}/' :")
+print("  X_train_raw.csv, X_test_raw.csv,")
 print("  X_train.csv, X_test.csv, X_train_scaled.csv, X_test_scaled.csv,")
 print("  y_train.csv, y_test.csv, groups_train.csv, groups_test.csv,")
 print("  prep_arbres.joblib, prep_lineaire.joblib")

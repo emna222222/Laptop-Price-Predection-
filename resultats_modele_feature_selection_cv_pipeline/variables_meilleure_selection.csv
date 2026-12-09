@@ -1,0 +1,14 @@
+Sélection,Expérience,Modèle,Variable encodée,Variable source
+Importance RF médiane,log_Prix_HT,XGBoost,CPU_Intel Core i3-1315U,CPU
+Importance RF médiane,log_Prix_HT,XGBoost,CPU_Intel Core i5-13420H,CPU
+Importance RF médiane,log_Prix_HT,XGBoost,GPU_AMD Radeon 780M,GPU
+Importance RF médiane,log_Prix_HT,XGBoost,GPU_Intel Iris Xe,GPU
+Importance RF médiane,log_Prix_HT,XGBoost,GPU_NVIDIA RTX 4060 Laptop,GPU
+Importance RF médiane,log_Prix_HT,XGBoost,Score CPU,Score CPU
+Importance RF médiane,log_Prix_HT,XGBoost,Cœurs,Cœurs
+Importance RF médiane,log_Prix_HT,XGBoost,Threads,Threads
+Importance RF médiane,log_Prix_HT,XGBoost,TDP (W),TDP (W)
+Importance RF médiane,log_Prix_HT,XGBoost,Cache (MB),Cache (MB)
+Importance RF médiane,log_Prix_HT,XGBoost,Score GPU,Score GPU
+Importance RF médiane,log_Prix_HT,XGBoost,VRAM (GB),VRAM (GB)
+Importance RF médiane,log_Prix_HT,XGBoost,Etat_Reconditionne,Etat_Reconditionne
