@@ -1,0 +1,216 @@
+{
+  "cpu": {
+    "AMD Ryzen 5 7640U": {
+      "Score CPU": 16000,
+      "Cœurs": 6,
+      "Threads": 12,
+      "TDP (W)": 28,
+      "Cache (MB)": 16
+    },
+    "AMD Ryzen 7 7840HS": {
+      "Score CPU": 24000,
+      "Cœurs": 8,
+      "Threads": 16,
+      "TDP (W)": 54,
+      "Cache (MB)": 16
+    },
+    "AMD Ryzen 9 7940HS": {
+      "Score CPU": 27000,
+      "Cœurs": 8,
+      "Threads": 16,
+      "TDP (W)": 54,
+      "Cache (MB)": 16
+    },
+    "Apple M3": {
+      "Score CPU": 26000,
+      "Cœurs": 8,
+      "Threads": 8,
+      "TDP (W)": 20,
+      "Cache (MB)": 20
+    },
+    "Intel Core i3-1315U": {
+      "Score CPU": 8500,
+      "Cœurs": 6,
+      "Threads": 8,
+      "TDP (W)": 15,
+      "Cache (MB)": 10
+    },
+    "Intel Core i5-13420H": {
+      "Score CPU": 14500,
+      "Cœurs": 8,
+      "Threads": 12,
+      "TDP (W)": 45,
+      "Cache (MB)": 12
+    },
+    "Intel Core i7-13700H": {
+      "Score CPU": 22000,
+      "Cœurs": 14,
+      "Threads": 20,
+      "TDP (W)": 45,
+      "Cache (MB)": 24
+    },
+    "Intel Core i9-13900H": {
+      "Score CPU": 28000,
+      "Cœurs": 14,
+      "Threads": 20,
+      "TDP (W)": 45,
+      "Cache (MB)": 24
+    }
+  },
+  "gpu": {
+    "AMD Radeon 780M": {
+      "Score GPU": 5000,
+      "VRAM (GB)": 0
+    },
+    "Apple M3 GPU (10 cœurs)": {
+      "Score GPU": 9500,
+      "VRAM (GB)": 0
+    },
+    "Intel Iris Xe": {
+      "Score GPU": 2500,
+      "VRAM (GB)": 0
+    },
+    "NVIDIA RTX 3050 Laptop": {
+      "Score GPU": 6500,
+      "VRAM (GB)": 4
+    },
+    "NVIDIA RTX 4060 Laptop": {
+      "Score GPU": 12000,
+      "VRAM (GB)": 8
+    },
+    "NVIDIA RTX 4070 Laptop": {
+      "Score GPU": 16000,
+      "VRAM (GB)": 8
+    },
+    "NVIDIA RTX 4080 Laptop": {
+      "Score GPU": 22000,
+      "VRAM (GB)": 12
+    },
+    "NVIDIA RTX 4090 Laptop": {
+      "Score GPU": 28000,
+      "VRAM (GB)": 16
+    }
+  },
+  "couples": [
+    [
+      "AMD Ryzen 5 7640U",
+      "AMD Radeon 780M"
+    ],
+    [
+      "AMD Ryzen 5 7640U",
+      "NVIDIA RTX 3050 Laptop"
+    ],
+    [
+      "AMD Ryzen 5 7640U",
+      "NVIDIA RTX 4060 Laptop"
+    ],
+    [
+      "AMD Ryzen 7 7840HS",
+      "AMD Radeon 780M"
+    ],
+    [
+      "AMD Ryzen 7 7840HS",
+      "NVIDIA RTX 3050 Laptop"
+    ],
+    [
+      "AMD Ryzen 7 7840HS",
+      "NVIDIA RTX 4060 Laptop"
+    ],
+    [
+      "AMD Ryzen 7 7840HS",
+      "NVIDIA RTX 4070 Laptop"
+    ],
+    [
+      "AMD Ryzen 7 7840HS",
+      "NVIDIA RTX 4080 Laptop"
+    ],
+    [
+      "AMD Ryzen 7 7840HS",
+      "NVIDIA RTX 4090 Laptop"
+    ],
+    [
+      "AMD Ryzen 9 7940HS",
+      "AMD Radeon 780M"
+    ],
+    [
+      "AMD Ryzen 9 7940HS",
+      "NVIDIA RTX 3050 Laptop"
+    ],
+    [
+      "AMD Ryzen 9 7940HS",
+      "NVIDIA RTX 4060 Laptop"
+    ],
+    [
+      "AMD Ryzen 9 7940HS",
+      "NVIDIA RTX 4070 Laptop"
+    ],
+    [
+      "AMD Ryzen 9 7940HS",
+      "NVIDIA RTX 4080 Laptop"
+    ],
+    [
+      "AMD Ryzen 9 7940HS",
+      "NVIDIA RTX 4090 Laptop"
+    ],
+    [
+      "Apple M3",
+      "Apple M3 GPU (10 cœurs)"
+    ],
+    [
+      "Intel Core i3-1315U",
+      "Intel Iris Xe"
+    ],
+    [
+      "Intel Core i5-13420H",
+      "Intel Iris Xe"
+    ],
+    [
+      "Intel Core i5-13420H",
+      "NVIDIA RTX 3050 Laptop"
+    ],
+    [
+      "Intel Core i5-13420H",
+      "NVIDIA RTX 4060 Laptop"
+    ],
+    [
+      "Intel Core i7-13700H",
+      "NVIDIA RTX 3050 Laptop"
+    ],
+    [
+      "Intel Core i7-13700H",
+      "NVIDIA RTX 4060 Laptop"
+    ],
+    [
+      "Intel Core i7-13700H",
+      "NVIDIA RTX 4070 Laptop"
+    ],
+    [
+      "Intel Core i7-13700H",
+      "NVIDIA RTX 4080 Laptop"
+    ],
+    [
+      "Intel Core i7-13700H",
+      "NVIDIA RTX 4090 Laptop"
+    ],
+    [
+      "Intel Core i9-13900H",
+      "NVIDIA RTX 3050 Laptop"
+    ],
+    [
+      "Intel Core i9-13900H",
+      "NVIDIA RTX 4060 Laptop"
+    ],
+    [
+      "Intel Core i9-13900H",
+      "NVIDIA RTX 4070 Laptop"
+    ],
+    [
+      "Intel Core i9-13900H",
+      "NVIDIA RTX 4080 Laptop"
+    ],
+    [
+      "Intel Core i9-13900H",
+      "NVIDIA RTX 4090 Laptop"
+    ]
+  ]
+}
